@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>密钥舱 - 技术支持与用户支持</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f8f7;
+      --surface: #ffffff;
+      --surface-strong: #eef6f2;
+      --text: #17201c;
+      --muted: #50635b;
+      --line: #d7e3dc;
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --accent: #3658a8;
+      --shadow: 0 18px 48px rgba(27, 45, 38, 0.10);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      background: var(--surface);
+    }
+
+    main,
+    .nav {
+      width: min(1040px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 18px 0;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-weight: 800;
+    }
+
+    .brand span {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: flex-end;
+    }
+
+    a {
+      color: var(--primary-dark);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      padding: 56px 0 64px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .intro,
+    .request-box,
+    section {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .intro {
+      padding: clamp(28px, 5vw, 48px);
+    }
+
+    .eyebrow {
+      margin: 0 0 16px;
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 760px;
+      font-size: clamp(34px, 6vw, 64px);
+      line-height: 1.08;
+    }
+
+    .lead {
+      max-width: 760px;
+      margin: 22px 0 0;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .request-box {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 18px;
+      padding: 28px;
+      background: var(--surface-strong);
+    }
+
+    .request-box h2,
+    section h2 {
+      margin: 0;
+      font-size: 24px;
+      line-height: 1.2;
+    }
+
+    .request-box p,
+    section p,
+    li {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 18px;
+      border-radius: 8px;
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    .button:hover {
+      background: var(--primary-dark);
+      text-decoration: none;
+    }
+
+    .support-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 24px;
+    }
+
+    section {
+      padding: 28px;
+    }
+
+    ul,
+    ol {
+      margin: 16px 0 0;
+      padding-left: 22px;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 12px;
+      margin: 18px 0 0;
+    }
+
+    .contact-item {
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fbfdfc;
+    }
+
+    .contact-label {
+      display: block;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .meta {
+      margin: 30px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 780px) {
+      .nav {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      nav {
+        justify-content: flex-start;
+      }
+
+      .hero,
+      .support-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">
+        密钥舱 / Key Vault
+        <span>MOSEN STUDIO · 莫深造物</span>
+      </div>
+      <nav aria-label="Support navigation">
+        <a href="#contact">联系支持</a>
+        <a href="#faq">常见问题</a>
+        <a href="privacy-policy.html">隐私政策</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="intro">
+        <p class="eyebrow">Official Support Website</p>
+        <h1>密钥舱技术支持与用户帮助</h1>
+        <p class="lead">如果你在使用密钥舱时遇到问题、需要提交反馈、请求技术支持，或想询问数据保存与隐私相关事项，可以通过本页面联系开发者。我们会阅读每一封支持邮件，并通常在 2-3 个工作日内回复。</p>
+      </div>
+
+      <aside class="request-box" id="contact">
+        <h2>提交问题或请求支持</h2>
+        <p>请点击下方按钮发送邮件。为了更快定位问题，建议在邮件中写明设备型号、iOS 版本、App 版本、问题描述和复现步骤。</p>
+        <a class="button" href="mailto:1031195221@qq.com?subject=Key%20Vault%20Support%20Request&body=Please%20describe%20your%20question%20or%20support%20request%3A%0A%0ADevice%3A%0AiOS%20version%3A%0AApp%20version%3A%0ASteps%20to%20reproduce%3A%0A">发送支持请求邮件</a>
+        <div class="contact-list" aria-label="Contact information">
+          <div class="contact-item">
+            <span class="contact-label">Support Email</span>
+            <a href="mailto:1031195221@qq.com">1031195221@qq.com</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Project Page</span>
+            <a href="https://github.com/jackliyan/codeRemember">github.com/jackliyan/codeRemember</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="support-grid">
+      <section>
+        <h2>支持范围</h2>
+        <ul>
+          <li>安装、启动、界面显示或语言切换问题。</li>
+          <li>账号记录新增、编辑、删除、分类管理和密码隐藏相关问题。</li>
+          <li>本地数据保存、卸载前注意事项、隐私政策相关疑问。</li>
+          <li>Bug 反馈、功能建议和其他 App 使用问题。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>邮件中请包含</h2>
+        <ol>
+          <li>你的问题或支持请求。</li>
+          <li>设备型号与 iOS 版本。</li>
+          <li>密钥舱 App 版本。</li>
+          <li>问题发生前后的操作步骤。</li>
+          <li>可选：不包含敏感信息的截图。</li>
+        </ol>
+      </section>
+
+      <section id="faq">
+        <h2>常见问题</h2>
+        <ul>
+          <li>密钥舱不需要网络接口，账号密码数据保存在本机。</li>
+          <li>账号记录保存在系统 Keychain 中；卸载 App 前请确认不再需要相关记录。</li>
+          <li>语言默认跟随系统，也可以在 App 首页左上角手动切换中文或 English。</li>
+          <li>如果你无法打开 App、无法新增记录或遇到显示异常，请发送支持邮件并附上复现步骤。</li>
+        </ul>
+      </section>
+
+      <section lang="en">
+        <h2>English Support</h2>
+        <p>For questions, bug reports, feature requests, or support with Key Vault, email <a href="mailto:1031195221@qq.com">1031195221@qq.com</a>.</p>
+        <p>Please include your device model, iOS version, app version, a description of the issue, and steps to reproduce it. Key Vault stores account records locally and does not require network APIs.</p>
+      </section>
+    </div>
+
+    <p class="meta">Last updated: July 8, 2026</p>
+  </main>
+</body>
+</html>
